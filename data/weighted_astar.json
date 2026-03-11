@@ -1,0 +1,38 @@
+[
+  {
+    "w": 1.0,
+    "cout": 8,
+    "noeuds": 6,
+    "garantie": 8.0
+  },
+  {
+    "w": 1.25,
+    "cout": 8,
+    "noeuds": 4,
+    "garantie": 10.0
+  },
+  {
+    "w": 1.5,
+    "cout": 8,
+    "noeuds": 4,
+    "garantie": 12.0
+  },
+  {
+    "w": 2.0,
+    "cout": 8,
+    "noeuds": 4,
+    "garantie": 16.0
+  },
+  {
+    "w": 3.0,
+    "cout": 8,
+    "noeuds": 4,
+    "garantie": 24.0
+  },
+  {
+    "w": 5.0,
+    "cout": 8,
+    "noeuds": 4,
+    "garantie": 40.0
+  }
+]

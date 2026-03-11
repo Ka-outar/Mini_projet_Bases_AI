@@ -1,0 +1,46 @@
+[
+  {
+    "taille": 10,
+    "ucs": {
+      "noeuds": 9,
+      "temps_ms": 0.0
+    },
+    "astar": {
+      "noeuds": 9,
+      "temps_ms": 0.0
+    }
+  },
+  {
+    "taille": 20,
+    "ucs": {
+      "noeuds": 11,
+      "temps_ms": 0.0
+    },
+    "astar": {
+      "noeuds": 11,
+      "temps_ms": 0.19359588623046875
+    }
+  },
+  {
+    "taille": 50,
+    "ucs": {
+      "noeuds": 50,
+      "temps_ms": 0.4004955291748047
+    },
+    "astar": {
+      "noeuds": 50,
+      "temps_ms": 0.19893646240234375
+    }
+  },
+  {
+    "taille": 100,
+    "ucs": {
+      "noeuds": 51,
+      "temps_ms": 0.9993076324462891
+    },
+    "astar": {
+      "noeuds": 51,
+      "temps_ms": 0.5991935729980469
+    }
+  }
+]

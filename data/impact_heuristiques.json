@@ -1,0 +1,23 @@
+[
+  {
+    "heuristique": "h_1 Adm.+Coh.",
+    "greedy_cout": 8,
+    "greedy_noeuds": 4,
+    "astar_cout": 8,
+    "astar_noeuds": 6
+  },
+  {
+    "heuristique": "h_2 Adm. non Coh.",
+    "greedy_cout": 8,
+    "greedy_noeuds": 4,
+    "astar_cout": 8,
+    "astar_noeuds": 6
+  },
+  {
+    "heuristique": "h_3 Non admissible",
+    "greedy_cout": 8,
+    "greedy_noeuds": 4,
+    "astar_cout": 8,
+    "astar_noeuds": 4
+  }
+]
